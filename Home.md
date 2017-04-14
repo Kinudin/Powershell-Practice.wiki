@@ -1,0 +1,1 @@
+The purpose of this project is to learn as much as possible about Powershell.
